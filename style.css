@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    min-height: 100vh;
+}
+
+.container {
+    width: 380px;
+    margin: 80px auto;
+    padding: 25px 28px;
+    background-color: #ffffff;
+    border-radius: 14px;
+
+    box-shadow: 0 12px 28px rgba(59, 130, 246, 0.25);
+}
+
+
+h2 {
+    text-align: center;
+
+    color: #1e40af;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+
+    color: #1e3a8a;
+}
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+
+    /* Pastel blue border + yellow bg */
+    border: 1px solid #bfdbfe;
+    background-color: #fefce8;
+
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin-top: 14px;
+    color: #ca8a04;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+body.light {
+    background: linear-gradient(135deg, #fef9c3, #dbeafe);
+}
+
+body.dark {
+    background: linear-gradient(135deg, #020617, #0f172a);
+}
+
+
+.dark .container {
+    background-color: #020617;
+    color: white;
+    box-shadow: 0 12px 28px rgba(255, 255, 255, 0.08);
+}
+
+.dark input {
+    background-color: #020617;
+    color: white;
+    border: 1px solid #334155;
+}
+
+.dark label,
+.dark h2,
+.dark p,
+.dark a {
+    color: #e5e7eb;
+}
